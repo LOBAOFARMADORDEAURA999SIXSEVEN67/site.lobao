@@ -1,0 +1,19 @@
+body{
+    background-color: brown;
+}
+
+.fotodaaura {
+    height: 250px;
+    width: 250px;
+}
+
+#titulofarmador{
+    color: orangered;
+    text-align: center;
+    font-size: 60px;
+} 
+
+p{
+    font-size: 100px;
+    background-color: red;
+}
